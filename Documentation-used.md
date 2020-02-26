@@ -18,3 +18,6 @@
 ## Progresive Web Apps (PWA)
 1. https://www.campusmvp.es/recursos/post/Que-son-las-Aplicaciones-Web-Progresivas-o-Progressive-Web-Apps.aspx
 
+## Testing
+1. https://jasmine.github.io/
+
