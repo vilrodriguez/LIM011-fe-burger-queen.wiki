@@ -20,4 +20,5 @@
 
 ## Testing
 1. https://jasmine.github.io/
+2. https://jasmine.github.io/2.0/introduction
 
