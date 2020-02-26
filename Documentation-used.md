@@ -12,3 +12,7 @@
 
 ## LIGHTHOUSE
 1. https://developers.google.com/web/tools/lighthouse/?hl=es
+
+## Progresive Web Apps (PWA)
+1. https://www.campusmvp.es/recursos/post/Que-son-las-Aplicaciones-Web-Progresivas-o-Progressive-Web-Apps.aspx
+
