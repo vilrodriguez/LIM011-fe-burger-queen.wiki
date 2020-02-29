@@ -7,6 +7,9 @@
 #### Instalación de Angular para el proyecto 
 2. https://www.youtube.com/watch?v=kqYuyACFVkE&t=732s
 
+#### POO - CLASSES 
+1. https://www.youtube.com/watch?v=2ZphE5HcQPQ
+2. https://www.freecodecamp.org/news/javascript-classes-tutorial/
 
 ## TYPESCRIPT 
 1. https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
