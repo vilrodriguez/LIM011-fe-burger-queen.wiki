@@ -4,6 +4,9 @@
 3. https://www.youtube.com/watch?v=kqYuyACFVkE
 4. https://ultimatecourses.com/blog/angular-decorators
 
+#### FIREBASE
+1. https://fireship.io/snippets/install-angularfire/
+
 #### Instalación de Angular para el proyecto 
 2. https://www.youtube.com/watch?v=kqYuyACFVkE&t=732s
 
