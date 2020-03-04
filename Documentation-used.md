@@ -4,6 +4,9 @@
 3. https://www.youtube.com/watch?v=kqYuyACFVkE
 4. https://ultimatecourses.com/blog/angular-decorators
 
+#### Directivas ngFor
+1. https://codecraft.tv/courses/angular/built-in-directives/ngfor/
+
 #### FIREBASE
 1. https://fireship.io/snippets/install-angularfire/
 
