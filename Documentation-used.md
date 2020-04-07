@@ -17,12 +17,20 @@
 1. https://www.youtube.com/watch?v=2ZphE5HcQPQ
 2. https://www.freecodecamp.org/news/javascript-classes-tutorial/
 
+## Testing
+1. https://codingpotions.com/angular-testing
+2. https://carlossolis.mobi/unit-testing-con-angular-setup-y-primeros-pasos-635f4f738f2d
+3. https://www.youtube.com/watch?v=zdRpIqMNuIM
+4. https://medium.com/@yonem9/haciendo-tests-en-angular-con-jasmine-y-karma-5b378368714f
+
 ## TYPESCRIPT 
 1. https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
 2. https://code.visualstudio.com/docs/typescript/typescript-tutorial
 3. https://www.typescriptlang.org/#download-links
 #### TypeScript Crash Course
 3. https://www.youtube.com/watch?v=rAy_3SIqT-E
+
+
 
 ## LIGHTHOUSE
 1. https://developers.google.com/web/tools/lighthouse/?hl=es
